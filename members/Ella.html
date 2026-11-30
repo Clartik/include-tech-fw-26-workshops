@@ -1,41 +1,122 @@
 <!-- Duplicate this file and then edit! -->
 <!DOCTYPE html>
 <html>
-    <head>
-        <!-- Metadata Stuff (DO NOT DELETE) -->
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>#include - Ella</title>
+<head>
+    <!-- Metadata Stuff (DO NOT DELETE) -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <!-- Adds #include Icon to Website Tab (DO NOT DELETE) -->
-        <link rel="icon" type="image/png" href="../assets/logo.png">
+    <title>#include - Ella</title>
 
-        <!-- Inter Font Import (DO NOT DELETE) -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Adds #include Icon to Website Tab (DO NOT DELETE) -->
+    <link rel="icon" type="image/png" href="../assets/logo.png">
 
-        <!-- CSS Imports -->
-        <link rel="stylesheet" href="../css/global.css">                <!-- Adds Default Styles like Background Graident -->
-        <link rel="stylesheet" href="../css/members/TEMPLATE.css">      <!-- Edit this! -->
+    <!-- Inter Font Import (DO NOT DELETE) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
 
-        <!-- JS Imports -->
-    </head>
-    <body class="include-background">
-        <!-- Uncomment this code if you want this page's header! -->
-        <!-- <header id="header">
-            <a id="header-logo-container" href="index.html">
-                <img src="../assets/logo.png" alt="#include Logo" width="40px" height="40px">
-                <p id="header-logo-text">include</p>
-            </a>
+    <!-- CSS Imports -->
+    <link rel="stylesheet" href="../css/global.css"> <!-- Adds Default Styles like Background Graident -->
+    <link rel="stylesheet" href="../css/members/TEMPLATE.css"> <!-- Edit this! -->
 
-            <nav id="header-nav">
-                <a class="header-nav-item" href="index.html">Home</a>
-            </nav>
-        </header> -->
+    <!-- JS Imports -->
+</head>
+
+<body class="include-background">
+    <nav class="navbar">
+        <h2 class="logo">Ella Gao</h2>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+
+            <li>
+                <a href="https://www.linkedin.com/in/tianshuo-gao-86aa96441/" target="_blank">
+                    LinkedIn
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1 id="home">Welcome to My Website!</h1>
+
+        <div id="image-info-container">
+            <img src="./images/pic.JPG" width="300px" height="280px" alt="My picture">
+            <div id="info-container">
+                <h2 id="about">About Me</h2>
+                <p>
+                    Hi, My name is Ella. I am a freshman majoring in Mathematics. I am from the bay area.
+                    I like to learn more about web development!
+                </p>
+
+                <h3> Hobbies</h3>
+                <ul>
+                    <li>Handcrafting</li>
+                    <li>Swimming</li>
+                    <li>Playing Piano</li>
+                    <li>Scrolling through social media</li>
+                </ul>
+            </div>
+        </div>
 
 
-    </body>
+
+        <section id="hobbies">
+            <h2> Things I Enjoy </h2>
+            <h4> These are my handcrafted flowers. I enjoy making them because it is a fun and creative activity!</h4>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./images/flower.jpeg" alt="Flowers">
+                    <div class="card-content">
+                        <h3>Tulip</h3>
+                        <p>
+                            This are tulips. I made those with twisted sticks.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./images/flower2.jpeg" alt="Flowers">
+                    <div class="card-content">
+                        <h3>Osmanthus fragrans</h3>
+                        <p>
+                            This is Osmanthus fragrans. I made this with twisted sticks.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./images/sunflower.jpeg" alt="Flowers">
+                    <div class="card-content">
+                        <h3>Sunflowers</h3>
+                        <p>
+                            Sunflowers are one of my favorite flowers becuase they look cheerful.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Thank you for visiting my website!</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="https://www.linkedin.com/in/tianshuo-gao-86aa96441/" target="_blank">
+                LinkedIn</a>
+        </div>
+        <p class="copyright">
+            © 2026 Ella. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
 </html>
