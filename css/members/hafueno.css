@@ -1,0 +1,227 @@
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color:white;
+    color: black;
+
+}
+.header-visual{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:16px, 24px;
+    background-color: rgb(26, 0, 26);
+    color: white;
+    margin-bottom:30px;
+    padding: 20px;
+    font-size:1.2rem;
+
+}
+
+.header-right a{
+    color:white;
+    font-size:1.2rem;
+    cursor: pointer;
+    transition: color 0.15s;
+
+}
+.header-right a:hover{
+    color: rgb(216, 180, 254);
+}
+.header-right nav{
+    display:flex;
+    gap: 20px
+}
+
+.footer-visual{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:16px, 24px;
+    background-color: rgb(26, 0, 26);
+    color:white;
+    margin-top: auto;
+    margin-bottom:0px;
+    padding: 20px;
+    font-size: 1.2rem;
+}
+
+.footer-right a{
+    color:white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.15s
+}
+
+.footer-right a:hover{
+    color: rgb(216, 180, 254);
+}
+
+.footer-right nav{
+    display: flex;
+    gap: 20px;
+}
+.top-half{
+    display:flex;
+    align-items:flex-start;
+    gap:190px;
+    padding:20px, 40px;
+    margin-left:30px;
+    margin-right:60px;
+}
+
+.image-info-container{
+    display:flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px, 40px;
+    margin-left: 30px;
+}
+
+.summer-activities{
+    display:flex;
+    justify-content: center;
+    gap:60px;
+    paddng: 20px, 40px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+img {
+    border: 3px, solid, black;
+    border-radius:4px;
+    transition:opacity 0.15s
+}
+img:hover{
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.summer-activities-info{
+    margin-left: 30px;
+    color: black;
+}
+
+.activity-1{
+    display: flex;
+    flex-direction:column;
+    flex: start;
+    margin-bottom: 6px;
+    color: black;
+    width:231px;
+    padding:4px;
+    border:3px, dotted, rgba(0, 0, 0, 0.572);
+    border-radius:6px;
+}
+
+.activity-1-image{
+    width:100%;
+    display: block;
+}
+
+.activity-2{
+    display: flex;
+    flex-direction:column;
+    flex: start;
+    margin-bottom: 6px;
+    color: black;
+    width: 231px;
+    padding:4px;
+    border:3px, dotted, rgba(0, 0, 0, 0.572);
+    border-radius:6px;
+}
+
+.activity-2-image{
+    width:100%
+    display:block;
+}
+
+.activity-3{
+    display: flex;
+    flex-direction:column;
+    flex: start;
+    margin-bottom: 6px;
+    color: black;
+    width: 306px;
+    padding:4px;
+    border:3px, dotted, rgba(0, 0, 0, 0.572);
+    border-radius:6px;
+}
+
+.activity-3-image{
+    width:100%
+    display:block;
+}
+
+
+.activity-4{
+    display: flex;
+    flex-direction:column;
+    flex: start;
+    margin-bottom: 6px;
+    color: black;
+    width: 231px;
+    padding:4px;
+    border:3px, dotted, rgba(0, 0, 0, 0.572);
+    border-radius:6px;
+}
+
+.activity-4-image{
+    width:100%
+    display:block;
+}
+
+
+/* Smooth transition when switching themes */
+body {
+    transition: background-color 0.25s, color 0.25s;
+}
+
+.section-title {
+    text-align: center;
+}
+
+/* Toggle Button Styling */
+#theme-toggle {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+#theme-toggle:hover {
+    background-color: rgb(216, 180, 254);
+    color: rgb(26, 0, 26);
+    border-color: rgb(216, 180, 254);
+}
+
+/* --- DARK MODE OVERRIDES --- */
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+body.dark-mode .summer-activities-info,
+body.dark-mode .activity-1,
+body.dark-mode .activity-2,
+body.dark-mode .activity-3,
+body.dark-mode .activity-4 {
+    color: #f5f5f5;
+}
+
+body.dark-mode .activity-1,
+body.dark-mode .activity-2,
+body.dark-mode .activity-3,
+body.dark-mode .activity-4 {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+body.dark-mode img {
+    border-color: #f5f5f5;
+}
